@@ -20,6 +20,7 @@ previews/
     ├── golden_apple.png
     ├── totem.png
     ├── gui_inventory.png
+    ├── gui_chest.png
     ├── day.png
     └── night.png
 ```
@@ -35,9 +36,10 @@ You do not need to edit the website code or manually register each image. Add th
 
 - Other supported images placed directly in the pack folder are added to the preview gallery.
 - Files beginning with `gui`, `inventory`, or `inv` are placed in the **GUI & Inventory** category.
+- Examples include `gui_inventory.png` and `gui_chest.png`.
 - Other root-level preview images are placed in **Items Previews**.
 - You can create subfolders to make additional categories. Each subfolder becomes its own gallery category, and its images are listed there automatically.
-- Image filenames are converted into readable preview titles. Use clear names such as `diamond_sword.png` or `gui_inventory.png`.
+- Image filenames are converted into readable preview titles. Use clear names such as `diamond_sword.png`, `gui_inventory.png`, or `gui_chest.png`.
 
 Supported gallery image formats: PNG, JPG, JPEG, WEBP, AVIF, and GIF.
 
